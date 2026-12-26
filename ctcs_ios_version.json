@@ -1,6 +1,6 @@
 ﻿{
     "version":  "1.0.0.1",
-    "downloadUrl":  "https://raw.githubusercontent.com/topzledwon8/update/refs/heads/main/CtcsIOS-1.0.0.1-win-x64.zip/CtcsIOS-1.0.0.1-win-x64.zip",
+    "downloadUrl":  "https://raw.githubusercontent.com/topzledwon8/update/refs/heads/main/CtcsIOS-1.0.0.1-win-x64.zip",
     "sha256":  "4F9A53EE232A6AAF31F7400A948F2C63AD3F620D73F15B47244826E8F860E98F",
     "notes":  "Fix retry 429/5xx Google Sheet, tự mở rộng hàng, cập nhật 2FA TOTP"
 }
