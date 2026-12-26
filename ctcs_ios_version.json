@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "downloadUrl": "https://.../CtcsIOS-1.2.0-win-x64.zip",
+  "sha256": "HEX_SHA256_CUA_FILE_ZIP",
+  "notes": "Fix upsert Google Sheet, thêm tự động 2FA TOTP"
+}
