@@ -1,6 +1,6 @@
 ﻿{
-    "version":  "1.0.0.3",
-    "downloadUrl":  "https://raw.githubusercontent.com/topzledwon8/update/refs/heads/main/CtcsIOS-1.0.0.3-win-x64.zip",
-    "sha256":  "F56B41F9B8CA3E8047460B00BE8795D0EAA936549FB484472DA80A12B71275BB",
-    "notes":  "open link!"
+    "version":  "1.0.0.4",
+    "downloadUrl":  "https://raw.githubusercontent.com/topzledwon8/update/refs/heads/main/CtcsIOS-1.0.0.4-win-x64.zip",
+    "sha256":  "0A430BEE883AF9CA84A95D2FF5B9964A04EB80E51CC954C8F76A8A7ECBEE157C",
+    "notes":  "fix bug!"
 }
